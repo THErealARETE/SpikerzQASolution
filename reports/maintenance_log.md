@@ -92,3 +92,10 @@
 | 18:39 | - | `health_check_run` | Daily health check d56041858edd: 15 accounts, 1 error/critical, 1 warning | healthcheck-bot |
 | 18:39 | XX-003 | `corrective_action` | Lock cleared but tokens revoked. Reconnect via Spikerz social-connect booked - issue left OPEN. [scripted mock operator] | mock-operator |
 | 18:39 | LI-002 | `corrective_action` | LinkedIn API degraded (503 through all retries). Re-run check next day. [scripted mock operator] | mock-operator |
+
+## Day 6 - 2026-11-28
+
+| Time (UTC) | Account | Event | Detail | Actor |
+|---|---|---|---|---|
+| 17:21 | LI-002 | `issue_resolved` | QA-006 no longer reproduces - closed | healthcheck-bot |
+| 17:21 | - | `health_check_run` | Daily health check 827f29473f74: 15 accounts, 1 error/critical, 0 warning | healthcheck-bot |
